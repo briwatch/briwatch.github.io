@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashish Sharma | Political Science, UNLV</title>
+<meta name="description" content="Ashish Sharma is a PhD candidate in Political Science at the University of Nevada, Las Vegas (UNLV), studying China's Belt and Road Initiative, development finance, and democracy in the Global South.">
+<meta name="author" content="Ashish Sharma">
+<link rel="canonical" href="https://briwatch.github.io/">
+<meta property="og:title" content="Ashish Sharma | Political Science, UNLV">
+<meta property="og:description" content="PhD candidate in Political Science at UNLV. China's Belt and Road Initiative, development finance, and democracy.">
+<meta property="og:image" content="https://github.com/briwatch.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Ashish Sharma","jobTitle":"PhD Candidate in Political Science","affiliation":{"@type":"CollegeOrUniversity","name":"University of Nevada, Las Vegas"},"email":"mailto:sharma7@unlv.nevada.edu","url":"https://briwatch.github.io/","sameAs":["https://github.com/briwatch","https://www.linkedin.com/in/5063-ashish"]}
+</script>
+<style>
+  :root { --ink:#1f2328; --muted:#59636e; --line:#d8dee4; --accent:#b10202; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: Georgia, "Times New Roman", serif; color:var(--ink); line-height:1.6; background:#fff; }
+  main { max-width:760px; margin:0 auto; padding:48px 24px 64px; }
+  header { display:flex; gap:28px; align-items:center; flex-wrap:wrap; padding-bottom:24px; border-bottom:1px solid var(--line); }
+  header img { width:132px; height:132px; border-radius:50%; object-fit:cover; }
+  h1 { margin:0; font-size:2.1rem; font-weight:normal; }
+  .role { margin:4px 0 12px; color:var(--muted); font-family: system-ui, sans-serif; font-size:1rem; }
+  nav a { margin-right:16px; font-family: system-ui, sans-serif; font-size:.95rem; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  h2 { font-size:1.05rem; font-family: system-ui, sans-serif; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:36px 0 10px; }
+  ul { padding-left:20px; margin:0; }
+  li { margin-bottom:8px; }
+  .note { color:var(--muted); font-style:italic; }
+  footer { margin-top:48px; font-family: system-ui, sans-serif; font-size:.85rem; color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="https://github.com/briwatch.png" alt="Ashish Sharma">
+    <div>
+      <h1>Ashish Sharma</h1>
+      <p class="role">PhD Candidate in Political Science, University of Nevada, Las Vegas</p>
+      <nav>
+        <a href="Ashish-Sharma-CV.pdf">CV</a>
+        <a href="mailto:sharma7@unlv.nevada.edu">Email</a>
+        <a href="https://www.linkedin.com/in/5063-ashish">LinkedIn</a>
+        <a href="https://github.com/briwatch">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <h2>About</h2>
+  <p>I am a PhD candidate in Political Science at the University of Nevada, Las Vegas, working in international relations and comparative politics. I study China's Belt and Road Initiative, development finance, and democracy in the Global South.</p>
+
+  <h2>Dissertation</h2>
+  <p><em>The Political Economy of China's Official Development Finance.</em><br>
+  Committee: Andrew Lugg (chair), Christian Jensen, Jared Oestman, Tirth Bhatta.</p>
+
+  <h2>Works in Progress</h2>
+  <ul>
+    <li>"Bilateral Authoritarianism: China's Belt and Road Initiative and the Erosion of Opposition Party Autonomy." <span class="note">Accepted for presentation, 19th Annual Conference on the Political Economy of International Organization (PEIO), 2027.</span></li>
+    <li>"A Change in Management: Leadership Turnover, Constituency Changes, and Rivalries" (with Mohammed Abdallah). <span class="note">Being revised for submission.</span></li>
+    <li>"Divergent Adaptation: How the Belt and Road Initiative Reshaped Bilateral and Multilateral Development Finance." <span class="note">Working paper.</span></li>
+    <li>"Death and Democracy" (with Damian Boldt and Devin Raszinski). <span class="note">In preparation.</span></li>
+  </ul>
+
+  <h2>Teaching</h2>
+  <ul>
+    <li>Instructor, PSC 231: Introduction to International Relations, UNLV (Fall 2025, Spring 2026)</li>
+    <li>Methods Teaching Assistant, Political Science Computer Lab, UNLV (2025 to 2026)</li>
+  </ul>
+
+  <h2>Education</h2>
+  <ul>
+    <li>PhD, Political Science, University of Nevada, Las Vegas (2024 to present)</li>
+    <li>MA, International Relations, South Asian University, New Delhi (2022)</li>
+    <li>Ashoka Scholars Program (International Relations), Ashoka University (2019)</li>
+    <li>BA (Hons.), Economics, Ashoka University (2018)</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>Department of Political Science, University of Nevada, Las Vegas<br>
+  <a href="mailto:sharma7@unlv.nevada.edu">sharma7@unlv.nevada.edu</a></p>
+
+  <footer>Last updated December 2026</footer>
+</main>
+</body>
+</html>
